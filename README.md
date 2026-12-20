@@ -1,2 +1,2 @@
 # LEETCODE-DAILY-QUESTION-SOLVING
-LeetCode Daily Question solving Submissions consistency.
+A structured collection of LeetCode problem solutions in C++, focusing on Data Structures, Algorithms, problem-solving skills, and consistent daily coding practice. Includes optimized solutions with time and space complexity analysis.
